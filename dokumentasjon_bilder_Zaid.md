@@ -61,6 +61,8 @@ Siste dag brukte vi **Remote Desktop Protocol (RDP)** for å koble til VM-ene p�
 Dette gjorde det mulig for IT-avdelingen å:
 - Fjernstyre ansattes maskiner
 - Feilsøke uten fysisk tilgang
+- jeg gjorde også en av ticket oppgaven med å sette opp en statisk ip
+  
 
 ![RDP tilkobling](../images/fredag-rdp-tilkobling.png)
 
