@@ -13,7 +13,7 @@ Deretter logget vi inn på ruteren og **endret nettverksnavnet (SSID) til `ZM`**
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/82901ca2-6bc8-41d3-a901-64355d52842d" />
 
 ![ZM nettverk](../images/mandag-zm-ssid.png)
-<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/668e7373-2759-4615-b7c8-9952d78e2ec7" />
+<img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/668e7373-2759-4615-b7c8-9952d78e2ec7" />
 
 ---
 
