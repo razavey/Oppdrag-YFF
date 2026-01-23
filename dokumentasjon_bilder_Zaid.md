@@ -10,7 +10,7 @@ Vi startet med å sette opp nettverket for bedriften. Ruteren ble først **resat
 
 Deretter logget vi inn på ruteren og **endret nettverksnavnet (SSID) til `ZM`**. Dette nettverket skulle brukes av alle PC-ene i bedriften.
 
-<img width="1237" height="1649" alt="image" src="https://github.com/user-attachments/assets/82901ca2-6bc8-41d3-a901-64355d52842d" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/82901ca2-6bc8-41d3-a901-64355d52842d" />
 
 ![ZM nettverk](../images/mandag-zm-ssid.png)
 <img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/668e7373-2759-4615-b7c8-9952d78e2ec7" />
