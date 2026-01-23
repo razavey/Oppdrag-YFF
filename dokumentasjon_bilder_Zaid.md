@@ -12,7 +12,6 @@ Deretter logget vi inn på ruteren og **endret nettverksnavnet (SSID) til `ZM`**
 
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/82901ca2-6bc8-41d3-a901-64355d52842d" />
 
-![ZM nettverk](../images/mandag-zm-ssid.png)
 <img width="auto" height="400" alt="image" src="https://github.com/user-attachments/assets/668e7373-2759-4615-b7c8-9952d78e2ec7" />
 
 ---
@@ -25,7 +24,8 @@ Vi endret nettverksinnstillingene ved å:
 - Bytte **Virtual Switch** til **External**
 - Dette gjorde at VM-ene fikk tilgang til det fysiske nettverket (ZM)
 
-![Hyper-V VM](../images/tirsdag-hyperv-vm.png)
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/c0b605c8-5e13-4c48-86f5-e2eec1498d42" />
+
 ![External Switch](../images/tirsdag-external-switch.png)
 
 ---
